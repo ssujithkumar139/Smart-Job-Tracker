@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Job Tracker</title>
+    <link rel="stylesheet" href="job tracker.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <h1>Smart Job Tracker</h1>
+        <p>Track your job applications efficiently</p>
+    </header>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+
+        <div class="dashboard-container">
+
+            <div class="card">
+                <h2>Total Applications</h2>
+                <p id="total-applications">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Number of Interviews</h2>
+                <p id="total-interviews">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Selected</h2>
+                <p id="total-selected">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Rejected</h2>
+                <p id="total-rejected">0</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ADD JOB -->
+    <section id="add-job">
+
+        <div class="form-container">
+
+            <h2>Add New Job</h2>
+
+            <form id="job-form">
+
+                <label for="company-name">Enter Company Name:</label>
+                <input
+                    type="text"
+                    id="company-name"
+                    placeholder="Enter company name"
+                >
+                <br><br>
+
+                <label for="job-role">Enter Role:</label>
+                <input
+                    type="text"
+                    id="job-role"
+                    placeholder="Enter your role"
+                >
+                <br><br>
+
+                <label for="application-date">Application Date:</label>
+                <input
+                    type="date"
+                    id="application-date"
+                >
+                <br><br>
+                <h2>Applications</h2>
+                <input
+                type="text"
+                id="search"
+                placeholder="Search company...">
+    
+
+                <label for="job-status">Status:</label>
+
+                <select id="job-status">
+                    <option>Applied</option>
+                    <option>Interview</option>
+                    <option>Rejected</option>
+                    <option>Selected</option>
+                </select>
+
+                <br><br>
+
+                <button type="submit" id="add-btn">
+                    Add Job
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- APPLICATIONS -->
+    <section id="applications">
+
+        <div class="table-container">
+
+            <h2>Applications</h2>
+
+            <table id="job-table" border="1">
+
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Role</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="job-list">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- ANALYTICS -->
+    <section id="analytics">
+
+        <div id="chart-container">
+
+            <h2>Analytics</h2>
+
+            <p>
+                Charts and statistics will appear here later.
+            </p>
+
+        </div>
+
+    </section>
+
+    <script src="job tracker.js"></script>
+
+</body>
+</html>

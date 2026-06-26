@@ -1,0 +1,163 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+}
+body{
+  background:#f4f6f9;
+  padding:20px;
+  font-family: sans-serif;
+}
+
+#header{
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+#company-name,#job-role,#application-date,#job-status,#add-btn{
+  padding: 5px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* Dashboard Section */
+
+#dashboard{
+    margin-bottom:30px;
+}
+
+/* Different Card Colors */
+
+.card:nth-child(1){
+    border-top:5px solid #3498db;
+}
+
+.card:nth-child(2){
+    border-top:5px solid #f39c12;
+}
+
+.card:nth-child(3){
+    border-top:5px solid #2ecc71;
+}
+
+.card:nth-child(4){
+    border-top:5px solid #e74c3c;
+}
+
+.card h2{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Add Job Form */
+
+.form-container{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom:30px;
+}
+
+.form-container h2{
+    margin-bottom:20px;
+}
+
+#job-form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+#company-name,
+#job-role,
+#application-date,
+#job-status{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* Button */
+
+#add-btn{
+    background:#3498db;
+    color:white;
+    border:none;
+    padding:12px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+#add-btn:hover{
+    background:#2980b9;
+}
+
+/* Applications Table */
+
+.table-container{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom:30px;
+}
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+#search{
+    width:100%;
+    padding:12px;
+    margin:15px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+#job-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+#job-table th{
+    background:#3498db;
+    color:white;
+    padding:12px;
+}
+
+#job-table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+/* Analytics Section */
+
+#chart-container{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
